@@ -13,7 +13,4 @@
 * [区间量开](https://github.com/relay3d/basic/wiki/relay3d-guide#区间量开)
 * [名词解释](https://github.com/relay3d/basic/wiki/relay3d-guide#名词解释)
 # [游戏价值](https://github.com/relay3d/basic/wiki/relay3d-value)
-# [分析](https://github.com/relay3d/basic/wiki/relay3d-analyse)
-* [盈利分析](https://github.com/relay3d/basic/wiki/relay3d-analyse#盈利分析)
-* [风险分析](https://github.com/relay3d/basic/wiki/relay3d-analyse#风险分析)
 # [常见问题](https://github.com/relay3d/basic/wiki/relay3d-question)
