@@ -20,5 +20,5 @@
 * [王者归来大奖](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#王者归来大奖)
 * [荣誉分红](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#荣誉分红)
 * [雨润奖](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#雨润奖)
-# [游戏价值](https://github.com/relay3d/basic/wiki/relay3d-value)
-# [常见问题](https://github.com/relay3d/basic/wiki/relay3d-question)
+# [游戏价值](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-value)
+# [常见问题](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-question)
