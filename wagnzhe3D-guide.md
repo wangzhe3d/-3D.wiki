@@ -1,6 +1,6 @@
 # 接力3D规则详解
 
-* [游戏概述](https://github.com/relay3d/basic/wiki/relay3d-guide#游戏概述)
+* [游戏概述](https://github.com/wangzhe3d/-3D/wiki/-guide#游戏概述)
 * [游戏模式](https://github.com/relay3d/basic/wiki/relay3d-guide#游戏模式)
 * [战队详情](https://github.com/relay3d/basic/wiki/relay3d-guide#战队详情)
 * [奖金分配](https://github.com/relay3d/basic/wiki/relay3d-guide#奖金分配)
