@@ -37,7 +37,7 @@
 ## 奖金分配
 
 购买key时，消耗的ETH分配一览表
-
+![购买key分配](http://a4.qpic.cn/psb?/V13s0PI84NQyKk/88xn2NpoVF*eZv9zVDDeYHWeUUf72zW7FRYLUi5MroM!/b/dBcAAAAAAAAA&ek=1&kp=1&pt=0&bo=jg0VBY4NFQUDEDU!&tl=1&vuin=3488686430&tm=1543557600&sce=60-1-1&rf=0-0)
 此表格体现的是，玩家购买key时，所消耗的ETH，会根据选择战队按照表格中的比例进行分配。
 假设你用 100ETH 买入key时，而且你选择加入王者战队，你投入的ETH中 27% （27 ETH）会进入奖池，31% （31 ETH）会分给key的持有者，20%（20ETH）会分给ACandy持有者，10%（10ETH）会分给邀请新用户的玩家，10%（10ETH）会随机空投给玩家，2%（2ETH）会留给运营团队。
 
@@ -70,28 +70,29 @@
 被邀请的玩家每购买一次key，邀请人就会获得购买key金额的奖励分成，具体比例如下：1个区块节点5%；2个区块节点3%；3个区块节点2%。
 ## 令牌置换方式
 王者世界玩家可以通过成为令牌节点从而拥有令牌以获得游戏的令牌分红。 令牌节点起步为1ETH。成为令牌节点50%的资金作为社区运营费，50%由智能合约按照实时价位自动配送令牌
-
+![令牌置换](http://a1.qpic.cn/psb?/V13s0PI83IuBna/T34GLv2MMHv6FJb0OoD8teh*.VEQ4PEVcTi9L9JAOw4!/b/dAgBAAAAAAAA&ek=1&kp=1&pt=0&bo=YwQKAgAAAAADF10!&tl=1&vuin=3488686430&tm=1543557600&sce=60-4-3&rf=viewer_4)
 当玩家的令牌由智能合约自动执行卖出成交之后，50%的收益是ETH可以提走。50%的收益只能用于购买Key。 每一支令牌经过6次分叉之后，智能合约会对其执行销毁。玩家可在任意时间重复、加仓购买令牌。玩家账号中令牌数量少于500支时，不获得动态奖励。
 
 ## 区块晋级
-
+![区块晋级](http://m.qpic.cn/psb?/V13s0PI83IuBna/EGJfTfCAqRkkzw5.XRExAUpjJ.uSV1SelpExe4PBDXU!/b/dDABAAAAAAAA&bo=WgScAQAAAAADF*E!&rf=viewer_4)
 ## 夺宝奇兵大赛
 
 每月上中下三旬各会奖励全网总算力2%给新晋的夺宝奇兵，以晋级的时间先后顺序评出第一名，第二名，第三名
-
+![奇宝夺兵](http://m.qpic.cn/psb?/V13s0PI83IuBna/aNK9Fr8V*zWfV43TO924H.g0fa7thc7nlWM3x.ytW3o!/b/dFQBAAAAAAAA&bo=WgRFAQAAAAADFyg!&rf=viewer_4)
 例：玩家A在上旬夺宝大赛中第一个晋升为夺宝奇兵，成为夺宝大赛第一名，中旬全网新增总算力为10000ETH，则A可获得100ETH。
 附：如在一旬中未有玩家晋升夺宝奇兵，则下一旬全网 总算力2%的分红累积，给到下一旬中晋级夺宝奇兵的前三名。如在一旬中只有一名玩家晋级，则由此玩家独得2%。如只有两名玩家晋级，则各得1%。
 
 ## 魔兽号大赛
-
+![魔兽号角1](http://m.qpic.cn/psb?/V13s0PI83IuBna/SRMfZJhwfpXkq6jo49zYnKxfeHfenFHKuLCfL5WkYrM!/b/dFMBAAAAAAAA&bo=BwTOAQAAAAADF*4!&rf=viewer_4)
+![魔兽2](http://m.qpic.cn/psb?/V13s0PI83IuBna/T34GLv2MMHv6FJb0OoD8teh*.VEQ4PEVcTi9L9JAOw4!/b/dAgBAAAAAAAA&bo=YwQKAgAAAAADF10!&rf=viewer_4)
 ## 王者归来大奖
 当玩家A在魔兽号角级别时，下级节点出现平级区块，甚至级别超越，则平级区块以下的差额奖截流。而当玩家A从魔兽号角晋级王者归来时，瞬间获得王者归来大奖，即曾在魔兽号角时平级的算力中累积的一部分一次性得到。
-
+![王者归来](http://m.qpic.cn/psb?/V13s0PI83IuBna/YVaXr9dqo1NivvbPl9ztu33YunMiTLerb4dEYtg67K0!/b/dC8BAAAAAAAA&bo=tgPfAQAAAAADF1k!&rf=viewer_4)
 ## 荣誉分红
 王者归来可得全网总算力3%加权分红
 比如：全网有3名玩家做到王者归来，全网当日总算力1000ETH，则共30ETH分红给三名王者归来，每名可获得10ETH；
 王者归来分红拿满3000ETH出局，级别保留，其余动态奖励继续享有
 
 ## 雨润奖
-
+![雨润奖](http://m.qpic.cn/psb?/V13s0PI83IuBna/CsyXtQNkme07JFo0iG06**qntGSdoHC2GA.ndVu9agE!/b/dLYAAAAAAAAA&bo=TQQKAgAAAAADF3M!&rf=viewer_4)
 
