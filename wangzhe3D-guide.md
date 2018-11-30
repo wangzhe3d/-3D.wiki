@@ -10,7 +10,7 @@
 王者3D是全球首屈一指得区块链游戏平台，在游戏平台中，所有的出入都是以太坊，由以太坊区块链网络智能合约自动分发收益和奖金，以及充提币，瞬时到账。通过区块链游戏里的数字资产和链上的资产建立映射关系，使游戏具有了金融属性。通过购买key和权证让所有玩家放心赚钱，从而实现财富的增长。
 ## 开始游戏
 在游戏开始之前，你需要以下准备工作：
-1. 下载接力3D app（https://front-k3d.ktpym.com/#/register?download=true&inviteCode=CKATSG）
+1. 下载王者3D app（https://front-k3d.ktpym.com/#/register?download=true&inviteCode=CKATSG）
 2. 注册完毕后，向您的钱包中充值ETH、ACandy
 3. 进入购买页面，可购买钥匙(简称Key)
 4. 进入分红页面，可购买权证(简称ACandy)
