@@ -37,13 +37,16 @@
 ## 奖金分配
 
 购买key时，消耗的ETH分配一览表
-![购买key分配](http://a4.qpic.cn/psb?/V13s0PI84NQyKk/88xn2NpoVF*eZv9zVDDeYHWeUUf72zW7FRYLUi5MroM!/b/dBcAAAAAAAAA&ek=1&kp=1&pt=0&bo=jg0VBY4NFQUDEDU!&tl=1&vuin=3488686430&tm=1543557600&sce=60-1-1&rf=0-0)
+![key分配](http://a3.qpic.cn/psb?/V13s0PI84NQyKk/V8rpeEZT1YyMqPxlltAgJoOeSEBqjjmfRrN7fvZ*KXc!/c/dBIAAAAAAAAA&ek=1&kp=1&pt=0&bo=jg0VBY4NFQUDEDU!&tl=1&vuin=464419782&tm=1543827600&sce=60-2-2&rf=0-0)
+
 此表格体现的是，玩家购买key时，所消耗的ETH，会根据选择战队按照表格中的比例进行分配。
 假设你用 100ETH 买入key时，而且你选择加入王者战队，你投入的ETH中 27% （27 ETH）会进入奖池，31% （31 ETH）会分给key的持有者，20%（20ETH）会分给ACandy持有者，10%（10ETH）会分给邀请新用户的玩家，10%（10ETH）会随机空投给玩家，2%（2ETH）会留给运营团队。
 
 
 奖池分配一览表
-![奖池分配](http://a1.qpic.cn/psb?/V13s0PI84NQyKk/udtC*KdaTZgpdp6ZRUqLY4aYL5Muno.XRnUqPd1j1RI!/m/dBgAAAAAAAAA&ek=1&kp=1&pt=0&bo=NANnATQDZwEDEDU!&tl=1&vuin=464419782&tm=1543824000&sce=60-4-3&rf=0-0)
+![奖池分配](http://a3.qpic.cn/psb?/V13s0PI84NQyKk/jHW2uKDzXUwnae0J*.LO5VkKG1w29ti*tGqMXTovqhY!/c/dCIBAAAAAAAA&ek=1&kp=1&pt=0&bo=2Q2lBNkNpQQDEDU!&tl=1&vuin=464419782&tm=1543827600&sce=60-2-2&rf=0-0)
+
+
 游戏结束后，获胜玩家选择的战队将决定奖金池中剩于50%的ETH如何分配。
 比如倒计时归零时，奖池有 100 ETH，而最后一位key购买者选择人族战队。赢家会直接在账户中获得池中 48%（48ETH）的奖金，2%（2ETH）分配给社区，由于赢家选择人族战队， 5% 奖金（2.5 ETH）会留在池中进入下一轮，20% (10 ETH) 会分给其他 key的持有者，10%（5ETH）会给 S3D 持有者，15%（7.5ETH）会给购买Key的倒数100名玩家。
 
