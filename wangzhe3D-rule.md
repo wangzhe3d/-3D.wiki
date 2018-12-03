@@ -43,7 +43,7 @@
 
 
 奖池分配一览表
-![奖池分配](http://b19.photo.store.qq.com/psb?/V13s0PI84NQyKk/zO5yJwhs5nILqtS7K6IdwdU4JUvkFCS2ReLdjR.E*EQ!/c/dBMAAAAAAAAA&bo=2Q2lBNkNpQQDEDU!&rf=mood_app)
+![奖池分配](http://a1.qpic.cn/psb?/V13s0PI84NQyKk/udtC*KdaTZgpdp6ZRUqLY4aYL5Muno.XRnUqPd1j1RI!/m/dBgAAAAAAAAA&ek=1&kp=1&pt=0&bo=NANnATQDZwEDEDU!&tl=1&vuin=464419782&tm=1543824000&sce=60-4-3&rf=0-0)
 游戏结束后，获胜玩家选择的战队将决定奖金池中剩于50%的ETH如何分配。
 比如倒计时归零时，奖池有 100 ETH，而最后一位key购买者选择人族战队。赢家会直接在账户中获得池中 48%（48ETH）的奖金，2%（2ETH）分配给社区，由于赢家选择人族战队， 5% 奖金（2.5 ETH）会留在池中进入下一轮，20% (10 ETH) 会分给其他 key的持有者，10%（5ETH）会给 S3D 持有者，15%（7.5ETH）会给购买Key的倒数100名玩家。
 
@@ -68,13 +68,13 @@
 奖金池里面的5%-15%（比例由获胜战队决定）的ETH 比例会进入计时奖金池，游戏结束时倒数100名购买key的玩家，按照顺序得到计时奖金池里面ETH救助。发放顺序是倒数第二名玩家得到计时奖金池的10%、第三名8%、第四名6%、第五名4%、第六名2%、依次递减。（倒数7-101概率从1.37%开始每次约递减0.01%）补偿末尾购买key玩家，还没来得及享受key分红、ACandy令牌分红，就结束游戏的一种奖励。
 ## 推荐奖励
 被邀请的玩家每购买一次key，邀请人就会获得购买key金额的奖励分成，具体比例如下：1个区块节点5%；2个区块节点3%；3个区块节点2%。
-## 令牌置换方式
+## 权证置换方式
 王者世界玩家可以通过成为令牌节点从而拥有令牌以获得游戏的权证分红。 权证节点起步为1ETH。成为权证节点50%的资金作为社区运营费，50%由智能合约按照实时价位自动配送权证
-![权证置换](http://a1.qpic.cn/psb?/V13s0PI83IuBna/T34GLv2MMHv6FJb0OoD8teh*.VEQ4PEVcTi9L9JAOw4!/b/dAgBAAAAAAAA&ek=1&kp=1&pt=0&bo=YwQKAgAAAAADF10!&tl=1&vuin=3488686430&tm=1543557600&sce=60-4-3&rf=viewer_4)
+![权证置换](http://a3.qpic.cn/psb?/V13s0PI84NQyKk/YwSHSTRKNVqdx12Cuq*Pz2bOcrRRp6E0CwykEMQqx2Y!/m/dCIBAAAAAAAA&ek=1&kp=1&pt=0&bo=KwScASsEnAEDEDU!&tl=1&vuin=464419782&tm=1543824000&sce=60-4-3&rf=0-0)
 当玩家的权证由智能合约自动执行卖出成交之后，50%的收益是ETH可以提走。50%的收益只能用于购买Key。 每一支权证经过6次分叉之后，智能合约会对其执行销毁。玩家可在任意时间重复、加仓购买令牌。玩家账号中令牌数量少于500支时，不获得动态奖励。
 
 ## 区块晋级
-![区块晋级](http://m.qpic.cn/psb?/V13s0PI83IuBna/EGJfTfCAqRkkzw5.XRExAUpjJ.uSV1SelpExe4PBDXU!/b/dDABAAAAAAAA&bo=WgScAQAAAAADF*E!&rf=viewer_4)
+![区块晋级](http://a3.qpic.cn/psb?/V13s0PI84NQyKk/cn8NjvPLNyZ6IzES0psO6G9EvyyGXm7UNu.WaHzdPRA!/b/dCIBAAAAAAAA&ek=1&kp=1&pt=0&bo=aQQ9AmkEPQIDEDU!&tl=1&vuin=464419782&tm=1543824000&sce=60-4-3&rf=viewer_311)
 ## 夺宝奇兵大赛
 
 每月上中下三旬各会奖励全网总算力2%给新晋的夺宝奇兵，以晋级的时间先后顺序评出第一名，第二名，第三名
@@ -92,6 +92,7 @@
 王者归来可得全网总算力3%加权分红
 比如：全网有3名玩家做到王者归来，全网当日总算力1000ETH，则共30ETH分红给三名王者归来，每名可获得10ETH；
 王者归来分红拿满5000ETH出局，级别保留，其余动态奖励继续享有
+![王者平级](http://a2.qpic.cn/psb?/V13s0PI84NQyKk/j22FxjmcS6oHAIMAzQ.*ASbE2BZYe5sRiUh8rhH8os0!/m/dCEBAAAAAAAA&ek=1&kp=1&pt=0&bo=agNkAWoDZAEDEDU!&tl=1&vuin=464419782&tm=1543824000&sce=60-4-3&rf=0-0)
 
 ## 雨润奖
 ![雨润奖](http://m.qpic.cn/psb?/V13s0PI83IuBna/CsyXtQNkme07JFo0iG06**qntGSdoHC2GA.ndVu9agE!/b/dLYAAAAAAAAA&bo=TQQKAgAAAAADF3M!&rf=viewer_4)
