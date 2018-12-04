@@ -13,7 +13,7 @@
 * [区间量开](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#区间量开)
 * [计时奖金](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#计时奖金)
 * [推荐奖励](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#推荐奖励)
-* [令牌置换方式](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#令牌置换方式)
+* [权证置换方式](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#权证置换方式)
 * [区块晋级](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#区块晋级)
 * [夺宝奇兵大赛](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#夺宝奇兵大赛)
 * [魔兽号大赛](https://github.com/wangzhe3d/-3D/wiki/wangzhe3D-rule#魔兽号大赛)
