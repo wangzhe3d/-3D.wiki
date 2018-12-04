@@ -44,7 +44,7 @@
 
 
 奖池分配一览表
-![奖池分派](http://a2.qpic.cn/psb?/V13s0PI84NQyKk/dpcc0bNjT6GqejRcw8h86TjY9sBKlSOZdEEXyAuEipQ!/c/dA0AAAAAAAAA&ek=1&kp=1&pt=0&bo=2Q2lBNkNpQQDEDU!&tl=1&vuin=464419782&tm=1543888800&sce=60-2-2&rf=0-0)
+![奖池分配](http://a3.qpic.cn/psb?/V13s0PI84NQyKk/D5*tUoj7cHkHjE7bWn6BtMuAX9hhG4gHg5MDvrZkXOo!/b/dBoAAAAAAAAA&ek=1&kp=1&pt=0&bo=2Q2lBNkNpQQDEDU!&tl=1&vuin=464419782&tm=1543888800&sce=60-1-1&rf=0-0)
 
 
 游戏结束后，获胜玩家选择的战队将决定奖金池中剩于50%的ETH如何分配。
