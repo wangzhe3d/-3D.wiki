@@ -37,10 +37,10 @@
 ## 奖金分配
 
 购买key时，消耗的ETH分配一览表
-![key分派](http://a2.qpic.cn/psb?/V13s0PI84NQyKk/82iAKFYPgkdUmbFDDK3YW1GDsO6olmqbr1aGLxmt3dU!/c/dA0AAAAAAAAA&ek=1&kp=1&pt=0&bo=jg0VBY4NFQUDEDU!&tl=1&vuin=464419782&tm=1543888800&sce=60-2-2&rf=0-0)
+![key分配](http://a3.qpic.cn/psb?/V13s0PI84NQyKk/zO*K5SmO5U*uh.zP8Di3rN3djUXXmWwW1jSNGGasLxk!/c/dCIBAAAAAAAA&ek=1&kp=1&pt=0&bo=jg0VBY4NFQUDEDU!&tl=1&vuin=464419782&tm=1544684400&sce=60-2-2&rf=0-0)
 
 此表格体现的是，玩家购买key时，所消耗的ETH，会根据选择战队按照表格中的比例进行分配。
-假设你用 100ETH 买入key时，而且你选择加入王者战队，你投入的ETH中 27% （27 ETH）会进入奖池，31% （31 ETH）会分给key的持有者，20%（20ETH）会分给ACandy持有者，10%（10ETH）会分给邀请新用户的玩家，10%（10ETH）会随机空投给玩家，2%（2ETH）会留给运营团队。
+假设你用 100ETH 买入key时，而且你选择加入王者战队，你投入的ETH中 20% （20ETH）会进入奖池，30% （30ETH）会分给key的持有者，20%（20ETH）会分给ACandy持有者，23%（23ETH）会分给邀请新用户的玩家，5%（5ETH）会随机空投给玩家，2%（2ETH）会留给运营团队。
 
 
 奖池分配一览表
@@ -78,7 +78,7 @@
 当玩家的权证由智能合约自动执行卖出成交之后，50%的收益是ETH可以提走。50%的收益只能用于购买Key。 每一支权证经过6次分叉之后，智能合约会对其执行销毁。玩家可在任意时间重复、加仓购买权证。玩家账号中权证数量少于1000支时，不获得动态奖励。
 
 ## 区块晋级
-![区块晋级](http://a3.qpic.cn/psb?/V13s0PI84NQyKk/cn8NjvPLNyZ6IzES0psO6G9EvyyGXm7UNu.WaHzdPRA!/b/dCIBAAAAAAAA&ek=1&kp=1&pt=0&bo=aQQ9AmkEPQIDEDU!&tl=1&vuin=464419782&tm=1543824000&sce=60-4-3&rf=viewer_311)
+![晋级](http://a3.qpic.cn/psb?/V13s0PI84NQyKk/54kfrrPXvbR4tE303Y4UFDC5cetbFodLq3jJeQf2YWA!/b/dBoAAAAAAAAA&ek=1&kp=1&pt=0&bo=TgQ0Ak4ENAIDEDU!&tl=1&vuin=464419782&tm=1544684400&sce=60-1-1&rf=0-0)
 ## 夺宝奇兵大赛
 
 每月上中下三旬各会奖励全网总算力2%给新晋的夺宝奇兵，以晋级的时间先后顺序评出第一名，第二名，第三名
